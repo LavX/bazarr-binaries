@@ -1,12 +1,20 @@
 {
   "data": [
     {
+      "text": "Bazarr+ just passed 100 stars on GitHub and 100,000 Docker image downloads! Thank you all. Many of you did more than click a star: you reported bugs, tested new versions before release and helped each other on Discord. Stars move Bazarr+ up in GitHub search, which is how new users find us. If you use Bazarr+ and haven't starred the repo yet, it takes two seconds: https://github.com/LavX/bazarr",
+      "link": "https://github.com/LavX/bazarr",
+      "hash": "",
+      "dismissible": true,
+      "timestamp": 1790380800,
+      "enabled": true
+    },
+    {
       "text": "7 new subtitle providers have joined the Provider Hub! Install from the marketplace without updating Bazarr+: BollyNook (Indian and Bollywood movie subtitles in 40+ languages), iSubtitles (movie and episode subtitles with broad multilingual coverage), Kitsunekko (Japanese and English anime subtitle directories and ZIP packs), Moviesubtitles (106k+ movie subtitles across 13 languages, strong on DivX/Xvid releases), My-Subs (movie and episode subtitles in English, French, and Spanish), SubCentral (high-quality German and English TV series subtitles from an active community forum), SubHD (Chinese-first movie and episode subtitles with active subtitle groups). Browse Subtitle Hub > Marketplace to install. Catalog: github.com/LavX/bazarr-provider-catalog",
       "link": "https://github.com/LavX/bazarr-provider-catalog",
       "hash": "",
       "dismissible": true,
       "timestamp": 1779926400,
-      "enabled": true
+      "enabled": false
     },
     {
       "text": "Bazarr+ v2.1.0 (LiveWire) is out! Ships a full subtitle editor inside Bazarr+: video preview with audio track selection, waveform timeline, inline cue editing, ffsubsync auto-sync, AI translation per cue, and 30+ keyboard shortcuts. Plus supervisor-backed startup with live SSE progress, request-a-stop on running jobs, opt-in subdl anime/pack support, and three upstream sync fixes that prevent silent stall conditions in long-running instances. Landing site: lavx.github.io/bazarr.",
@@ -30,7 +38,7 @@
       "hash": "",
       "dismissible": true,
       "timestamp": 1779667200,
-      "enabled": true
+      "enabled": false
     },
     {
       "text": "fansubs.ru has joined the Provider Hub! A Russian fan-subtitle source is now installable from the marketplace. Open Subtitle Hub > Marketplace to install, no Bazarr+ update required. Catalog: github.com/LavX/bazarr-provider-catalog",
@@ -38,7 +46,7 @@
       "hash": "",
       "dismissible": true,
       "timestamp": 1779667200,
-      "enabled": true
+      "enabled": false
     }
   ]
 }
